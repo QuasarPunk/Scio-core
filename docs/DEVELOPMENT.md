@@ -17,6 +17,10 @@ git status --short -uall
 
 Si se usa el lanzador, verificar `py -3 --version` y sustituir `python` por `py -3`. La opción UTF-8 ayuda al capturar salida con acentos.
 
+## Chat
+
+Las pruebas sustituyen el transporte y no necesitan Ollama. Para el ensayo real seguir [FIRST-DIALOGUE](FIRST-DIALOGUE.md). Los valores activos están en `scio/adapters/ollama.py`. El adaptador acepta `chat(messages, timeout=120)` con segundos de espera de socket. No se lee ningún TOML local. El modo de una petición devuelve 1 ante error de chat. Ctrl+C termina con 130 y EOF con 0.
+
 ## Entorno opcional
 
 ```powershell

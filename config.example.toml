@@ -1,5 +1,6 @@
-# Ejemplo ilustrativo. La CLI todavía no lee configuración.
-[scio]
-name = "Scio"
-mode = "local"
-model = "" # Pendiente de evaluación
+# Ilustrativo. La CLI no lee este archivo. Valores de scio/adapters/ollama.py.
+[ollama]
+model = "qwen3.5:4b"
+num_ctx = 4096
+num_predict = 256
+timeout_seconds = 120

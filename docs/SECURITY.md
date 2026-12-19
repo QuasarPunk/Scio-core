@@ -2,7 +2,7 @@
 
 ## Alcance actual
 
-La CLI se ejecuta localmente. No abre puertos, ejecuta herramientas, lee documentos del usuario ni mantiene sesiones. Las reglas siguientes son requisitos para futuras integraciones. Aún no existe un motor de permisos.
+La CLI se ejecuta localmente. Solo chat inicia conexiones hacia Ollama en loopback con un tag fijo. Mantiene historial en RAM. Scio no escucha en puertos, ejecuta herramientas, lee documentos del usuario ni persiste conversaciones. El operador debe verificar el listener y el modelo local antes de usar chat. Las reglas siguientes son requisitos para futuras integraciones. Aún no existe un motor de permisos.
 
 ## Política prevista
 

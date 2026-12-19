@@ -2,6 +2,10 @@
 
 **Propuesta del 18 de diciembre de 2026.** Basada en la revisión fundacional 2.1. Sin instalación ni benchmarks en esta tarea.
 
+## Estado en fase 1A
+
+El primer adaptador directo ya existe. Inferencia local validada con `qwen3.5:4b` a 4096 tokens de contexto. Hermes continúa propuesto para 1B.
+
 ## Decisión
 
 Primero medir conversación directa con Ollama para Windows. Qwen3.5 4B y 9B son candidatos sujetos a CPU, RAM, GPU, VRAM, espacio, calidad y latencia. Conservar ese adaptador como contingencia local.

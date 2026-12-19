@@ -8,8 +8,12 @@
 - `python -m unittest discover -s tests -v` aprobó 4 de 4 pruebas de versión, ayuda, estado y argumento inválido. Sin bloqueos de fase 0.
 - Antes del primer commit quedan por revisar privacidad de Archivos, selección de archivos y licencia.
 
-## Fase 1 pendiente
+## Relevamiento de fase 0
 
 Relevamiento preliminar local mediante CIM y Get-PSDrive. AMD Ryzen 5 4600G, 15,4 GiB de RAM visible, AMD Radeon Graphics y aproximadamente 17,7 GiB libres en C al consultar. VRAM sin dato fiable.
 
-Revalidar recursos disponibles antes de elegir un modelo. Faltan mediciones de diálogo directo con Ollama y evaluación controlada de Hermes, incluido el contexto efectivo. No se realizaron benchmarks.
+## Fase 1A · v0.1.0-alpha.1 · 2026-12-18
+
+Se partió del commit f49091d en main con ambos documentos fundacionales ya rastreados. La CLI incluye chat y el adaptador local. Pasaron las 4 pruebas iniciales y luego las 15 pruebas offline. El titular autorizó el modelo instalado `qwen3.5:4b` (Q4_K_M). Las 15 pruebas volvieron a pasar con ese tag fijo.
+
+**Validación técnica 1A completa con observaciones.** El [ensayo real](FIRST-DIALOGUE.md) dio diez respuestas en 66,79 s tras una presentación en frío de 23,58 s. Generación de unos 4,65 tokens/s en caliente, contexto 4096, inferencia por CPU y 0 bytes de VRAM. CPU global media del ensayo principal 61,8 % y RAM disponible mínima 2,70 GiB. El reinicio funcionó. Falló la pregunta ambigua sobre Orión y acertó en un control explícito posterior. El resumen añadió una valoración y la presentación excedió la longitud solicitada. Desconexión y timeout se probaron con dobles. Hermes sigue pendiente para 1B.
