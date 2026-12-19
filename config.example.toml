@@ -1,0 +1,5 @@
+# Ejemplo ilustrativo. La CLI todavía no lee configuración.
+[scio]
+name = "Scio"
+mode = "local"
+model = "" # Pendiente de evaluación

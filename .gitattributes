@@ -1,0 +1,6 @@
+# Texto en UTF-8 nativo, sin recodificación.
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+*.toml text eol=lf
+Archivos/** !text !eol
