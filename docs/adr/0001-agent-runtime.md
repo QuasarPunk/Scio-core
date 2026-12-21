@@ -31,3 +31,7 @@ Enlaces conservados para evaluación posterior, sin verificación en línea en f
 - [Hermes Agent](https://github.com/NousResearch/hermes-agent), [Windows](https://github.com/NousResearch/hermes-agent/blob/main/website/docs/user-guide/windows-native.md), [proveedores y contexto](https://github.com/NousResearch/hermes-agent/blob/main/website/docs/integrations/providers.md), [API](https://hermesagent.com/docs/user-guide/features/api-server), [MCP](https://hermesagent.com/docs/user-guide/features/mcp) y [herramientas](https://github.com/NousResearch/hermes-agent/blob/main/website/docs/reference/toolsets-reference.md).
 - [Ollama en Windows](https://github.com/ollama/ollama/blob/main/docs/windows.mdx), [Qwen3.5](https://ollama.com/library/qwen3.5/tags) y [llamadas a herramientas](https://github.com/ollama/ollama/blob/main/docs/capabilities/tool-calling.mdx).
 - [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness), [OpenClaw](https://github.com/openclaw/openclaw) y [DeepSeek API](https://api-docs.deepseek.com/quick_start/pricing/) como referencia remota futura.
+
+## Fase 1B.1 · 2026-12-21
+
+La [medición](../HERMES-FEASIBILITY.md) alcanzó 32768 efectivos por CPU. La proyección a 65536 deja unos 2,49 GiB disponibles. Se mantiene la propuesta y el diálogo directo. Antes de instalar Hermes, demostrar margen a 65536 y obtener autorización de Alí. La decisión requiere además aislamiento y rendimiento comprobados.

@@ -1,4 +1,4 @@
-# Progreso · 2026-12-18
+# Progreso · 2026-12-21
 
 ## Fase 0 completa · v0.0.1
 
@@ -17,3 +17,7 @@ Relevamiento preliminar local mediante CIM y Get-PSDrive. AMD Ryzen 5 4600G, 15,
 Se partió del commit f49091d en main con ambos documentos fundacionales ya rastreados. La CLI incluye chat y el adaptador local. Pasaron las 4 pruebas iniciales y luego las 15 pruebas offline. El titular autorizó el modelo instalado `qwen3.5:4b` (Q4_K_M). Las 15 pruebas volvieron a pasar con ese tag fijo.
 
 **Validación técnica 1A completa con observaciones.** El [ensayo real](FIRST-DIALOGUE.md) dio diez respuestas en 66,79 s tras una presentación en frío de 23,58 s. Generación de unos 4,65 tokens/s en caliente, contexto 4096, inferencia por CPU y 0 bytes de VRAM. CPU global media del ensayo principal 61,8 % y RAM disponible mínima 2,70 GiB. El reinicio funcionó. Falló la pregunta ambigua sobre Orión y acertó en un control explícito posterior. El resumen añadió una valoración y la presentación excedió la longitud solicitada. Desconexión y timeout se probaron con dobles. Hermes sigue pendiente para 1B.
+
+## Fase 1B.1 · 2026-12-21
+
+Se preservó 1A y su versión. Pasaron las 15 pruebas offline y el chat real respondió a 4096. La [evaluación](HERMES-FEASIBILITY.md) llegó a 32768 efectivos con 3,55 GiB libres de mínimo. Se postergó Hermes por recursos. 1B.2 pendiente de margen a 65536 y autorización.
